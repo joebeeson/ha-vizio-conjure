@@ -3125,14 +3125,14 @@ wheels = [
 
 [[package]]
 name = "vizaio"
-version = "0.7.0"
+version = "0.7.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/91/a2/30ce39d2fdbf28885004b651f4498224d03ef992d0a7bfebd952e85c0db5/vizaio-0.7.0.tar.gz", hash = "sha256:c5fd97eb31eb4992d2a6e8160d4f3d9f63c8ac81f94287a6f44e01f364c23903", size = 137895, upload-time = "2026-09-07T16:30:09.611Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/9b/bc/4660fcec0b999ba23f281849c9fced40743ede66b2e592bda225334845b6/vizaio-0.7.1.tar.gz", hash = "sha256:3b9329ee8e1e98c78f3d2e011a2cfa5279c695bba3156f7a014e483d9b98394c", size = 139488, upload-time = "2026-11-20T22:51:47.9Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/7d/69/48346b3a301f053afc5a95da502c8bf83265b7cfcf9f6161d8250c659bb6/vizaio-0.7.0-py3-none-any.whl", hash = "sha256:075b00a2704e8f9aea7d66c3ba0471bfd6a996e0ff1768e9a6cf67002cb2765b", size = 131976, upload-time = "2026-09-07T16:30:08.07Z" },
+    { url = "https://files.pythonhosted.org/packages/70/3f/4839e26fc5377d221c9faf233117d5a4ae30928a13c093aa2b356d08786f/vizaio-0.7.1-py3-none-any.whl", hash = "sha256:25b0109319e8f9f6589e84ca2e140240ee25c325a8f975dc19ca430d353f406c", size = 133291, upload-time = "2026-11-20T22:51:46.682Z" },
 ]
 
 [[package]]
